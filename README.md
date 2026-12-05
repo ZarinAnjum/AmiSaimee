@@ -19,7 +19,7 @@ index.html                        Single-page site
 css/styles.css                    Design tokens, layout, components, responsive rules
 js/main.js                        Theme, navigation, scroll reveals, pointer effects
 assets/favicon.svg                Monogram favicon
-assets/Zarin-Anjum-Saimee-CV.docx Downloadable CV
+assets/Zarin_Anjum_Saimee_CV__.pdf  Downloadable CV
 me.jpeg                           Portrait used in the hero
 ```
 
