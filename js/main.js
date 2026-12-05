@@ -393,10 +393,12 @@
           }, 2000);
         })
         .catch(function () {
-          // Fall back to the browser's native link handling.
+          // Fall back to GitHub's raw file, which is served as a binary download.
           var fallback = document.createElement("a");
-          fallback.href = link.href;
+          fallback.href =
+            "https://raw.githubusercontent.com/ZarinAnjum/AmiSaimee/main/assets/Zarin_Anjum_Saimee_CV__.pdf";
           fallback.download = filename;
+          fallback.rel = "noopener";
           document.body.appendChild(fallback);
           fallback.click();
           fallback.remove();
