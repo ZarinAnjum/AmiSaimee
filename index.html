@@ -6,11 +6,11 @@
   <title>Zarin Anjum Saimee — CSE Undergraduate &amp; Developer</title>
   <meta name="description" content="Portfolio of Zarin Anjum Saimee, a final-year Computer Science and Engineering student at AIUB with a 3.85 CGPA, experienced in software projects, research, and club leadership.">
   <meta name="author" content="Zarin Anjum Saimee">
-  <meta name="theme-color" content="#080a0e">
+  <meta name="theme-color" content="#0a0407">
   <meta property="og:title" content="Zarin Anjum Saimee — CSE Undergraduate &amp; Developer">
   <meta property="og:description" content="Final-year CSE student at AIUB with a 3.85 CGPA, building software projects and research.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="profile_picture.jpg">
+  <meta property="og:image" content="me.jpeg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,6 +61,11 @@
 
   <div class="grain" aria-hidden="true"></div>
 
+  <div class="cursor" aria-hidden="true">
+    <span class="cursor__ring"></span>
+    <span class="cursor__dot"></span>
+  </div>
+
   <header class="site-header">
     <nav class="nav shell" aria-label="Primary">
       <a class="brand" href="#home" aria-label="Zarin Anjum Saimee — home">
@@ -72,6 +77,7 @@
         <a class="nav-link is-active" href="#home" aria-current="location">Home</a>
         <a class="nav-link" href="#about">About</a>
         <a class="nav-link" href="#works">Works</a>
+        <a class="nav-link" href="#references">References</a>
 
         <div class="nav-drawer-extra">
           <p class="nav-drawer-label">Say hello</p>
@@ -146,6 +152,10 @@
               Get in touch
               <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
             </a>
+            <a class="btn btn--ghost" href="assets/Zarin-Anjum-Saimee-CV.docx" download="Zarin-Anjum-Saimee-CV.docx">
+              Download CV
+              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            </a>
           </div>
 
           <div class="hero-socials" data-reveal style="--delay: 340ms">
@@ -169,7 +179,7 @@
             <div class="portrait-glow" aria-hidden="true"></div>
             <span class="portrait-ring" aria-hidden="true"></span>
             <figure class="portrait">
-              <img src="profile_picture.jpg" alt="Portrait of Zarin Anjum Saimee" width="960" height="1280" fetchpriority="high">
+              <img src="me.jpeg" alt="Portrait of Zarin Anjum Saimee" width="1600" height="1600" fetchpriority="high">
             </figure>
             <div class="float-chip float-chip--cgpa">
               <span class="float-chip__label">CGPA</span>
@@ -300,7 +310,7 @@
                 <div><span>Languages</span><strong>English &amp; Bangla</strong></div>
               </li>
             </ul>
-            <a class="btn btn--ghost btn--wide" href="ZA_cv.pdf" download>
+            <a class="btn btn--ghost btn--wide" href="assets/Zarin-Anjum-Saimee-CV.docx" download="Zarin-Anjum-Saimee-CV.docx">
               Download CV
               <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
             </a>
@@ -448,11 +458,11 @@
 
         <div class="project-list">
           <article class="project" data-reveal data-spotlight>
-            <a class="project-link" href="https://github.com/ZarinAnjum/Webtech-Group-4" target="_blank" rel="noopener">
+            <div class="project-link">
               <span class="project-num" aria-hidden="true">01</span>
               <div class="project-main">
                 <p class="project-kicker">Full-stack web app · Spring 2025–26 <span class="project-flag">Featured</span></p>
-                <h3>PHP MVC E-Commerce</h3>
+                <h3><a class="project-title-link" href="https://github.com/ZarinAnjum/Webtech-Group-4" target="_blank" rel="noopener">PHP MVC E-Commerce</a></h3>
                 <p class="project-desc">
                   An e-commerce web application built on PHP MVC architecture, focused on
                   product, inventory, and order management — with product browsing, search,
@@ -462,20 +472,26 @@
                   <li class="tag">PHP</li><li class="tag">MVC</li><li class="tag">MySQL</li>
                   <li class="tag">AJAX</li><li class="tag">JavaScript</li>
                 </ul>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/ZarinAnjum/Webtech-Group-4" target="_blank" rel="noopener">
+                    <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+                    GitHub
+                  </a>
+                </div>
               </div>
               <span class="project-arrow" aria-hidden="true">
                 <svg class="icon"><use href="#i-arrow-up-right"></use></svg>
               </span>
-              <span class="visually-hidden">View PHP MVC E-Commerce on GitHub (opens in a new tab)</span>
-            </a>
+              <span class="visually-hidden">View the PHP MVC E-Commerce repository on GitHub (opens in a new tab)</span>
+            </div>
           </article>
 
           <article class="project" data-reveal style="--delay: 60ms" data-spotlight>
-            <a class="project-link" href="https://github.com/ZarinAnjum/Unicircle" target="_blank" rel="noopener">
+            <div class="project-link">
               <span class="project-num" aria-hidden="true">02</span>
               <div class="project-main">
                 <p class="project-kicker">Software project plan · Summer 2024–25</p>
-                <h3>UniCircle</h3>
+                <h3><a class="project-title-link" href="https://zarinanjum.github.io/Unicircle/" target="_blank" rel="noopener">UniCircle</a></h3>
                 <p class="project-desc">
                   A software project plan for a university student-focused platform that
                   supports academic and non-academic needs — from research and scope to a
@@ -484,20 +500,62 @@
                 <ul class="tags" aria-label="Technologies used">
                   <li class="tag">Product planning</li><li class="tag">Research</li><li class="tag">Documentation</li>
                 </ul>
+                <div class="project-actions">
+                  <a class="project-action project-action--live" href="https://zarinanjum.github.io/Unicircle/" target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                    Visit live site
+                  </a>
+                  <a class="project-action" href="https://github.com/ZarinAnjum/Unicircle" target="_blank" rel="noopener">
+                    <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+                    GitHub
+                  </a>
+                </div>
               </div>
               <span class="project-arrow" aria-hidden="true">
                 <svg class="icon"><use href="#i-arrow-up-right"></use></svg>
               </span>
-              <span class="visually-hidden">View UniCircle on GitHub (opens in a new tab)</span>
-            </a>
+              <span class="visually-hidden">Open the UniCircle live site (opens in a new tab)</span>
+            </div>
           </article>
 
           <article class="project" data-reveal style="--delay: 120ms" data-spotlight>
-            <a class="project-link" href="https://github.com/ZarinAnjum/BeginnerWarrior" target="_blank" rel="noopener">
+            <div class="project-link">
               <span class="project-num" aria-hidden="true">03</span>
               <div class="project-main">
+                <p class="project-kicker">AI hackathon project · November 2025 <span class="project-flag">Hackathon</span></p>
+                <h3><a class="project-title-link" href="https://zarinanjum.github.io/AquAlert/" target="_blank" rel="noopener">AquAlert</a></h3>
+                <p class="project-desc">
+                  An AI-powered water monitoring system built with a team for the Solvio AI
+                  Hackathon Round 2 — combining smart water-quality monitoring with an
+                  intelligent alerting layer.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li class="tag">AI</li><li class="tag">Water monitoring</li><li class="tag">Team project</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="project-action project-action--live" href="https://zarinanjum.github.io/AquAlert/" target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                    Visit live site
+                  </a>
+                  <a class="project-action" href="https://github.com/ZarinAnjum/AquAlert" target="_blank" rel="noopener">
+                    <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg class="icon"><use href="#i-arrow-up-right"></use></svg>
+              </span>
+              <span class="visually-hidden">Open the AquAlert live site (opens in a new tab)</span>
+            </div>
+          </article>
+
+          <article class="project" data-reveal style="--delay: 180ms" data-spotlight>
+            <div class="project-link">
+              <span class="project-num" aria-hidden="true">04</span>
+              <div class="project-main">
                 <p class="project-kicker">JavaScript 2D game · Spring 2024–25</p>
-                <h3>Scholar Vs Warriors</h3>
+                <h3><a class="project-title-link" href="https://github.com/ZarinAnjum/BeginnerWarrior" target="_blank" rel="noopener">Scholar Vs Warriors</a></h3>
                 <p class="project-desc">
                   A simple 2D game built from scratch in JavaScript — the project where I
                   learned game loops, collision logic, and the joy of shipping something
@@ -506,17 +564,50 @@
                 <ul class="tags" aria-label="Technologies used">
                   <li class="tag">JavaScript</li><li class="tag">Canvas</li><li class="tag">Game logic</li>
                 </ul>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/ZarinAnjum/BeginnerWarrior" target="_blank" rel="noopener">
+                    <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+                    GitHub
+                  </a>
+                </div>
               </div>
               <span class="project-arrow" aria-hidden="true">
                 <svg class="icon"><use href="#i-arrow-up-right"></use></svg>
               </span>
-              <span class="visually-hidden">View Scholar Vs Warriors on GitHub (opens in a new tab)</span>
-            </a>
+              <span class="visually-hidden">View the Scholar Vs Warriors repository on GitHub (opens in a new tab)</span>
+            </div>
           </article>
 
-          <article class="project" data-reveal style="--delay: 180ms" data-spotlight>
+          <article class="project" data-reveal style="--delay: 240ms" data-spotlight>
             <div class="project-link">
-              <span class="project-num" aria-hidden="true">04</span>
+              <span class="project-num" aria-hidden="true">05</span>
+              <div class="project-main">
+                <p class="project-kicker">Personal website · 2025–26</p>
+                <h3><a class="project-title-link" href="https://github.com/ZarinAnjum/AmiSaimee" target="_blank" rel="noopener">Virtual Portfolio</a></h3>
+                <p class="project-desc">
+                  This site — a responsive, theme-switching portfolio built from scratch with
+                  plain HTML, CSS, and JavaScript, and published with GitHub Pages.
+                </p>
+                <ul class="tags" aria-label="Technologies used">
+                  <li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li><li class="tag">GitHub Pages</li>
+                </ul>
+                <div class="project-actions">
+                  <a class="project-action" href="https://github.com/ZarinAnjum/AmiSaimee" target="_blank" rel="noopener">
+                    <svg class="icon icon--fill" aria-hidden="true"><use href="#i-github"></use></svg>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg class="icon"><use href="#i-arrow-up-right"></use></svg>
+              </span>
+              <span class="visually-hidden">View the Virtual Portfolio repository on GitHub (opens in a new tab)</span>
+            </div>
+          </article>
+
+          <article class="project" data-reveal style="--delay: 300ms" data-spotlight>
+            <div class="project-link">
+              <span class="project-num" aria-hidden="true">06</span>
               <div class="project-main">
                 <p class="project-kicker">Research paper · Summer 2025–26 <span class="project-flag">Publication</span></p>
                 <h3>HumanAI-Bangla</h3>
@@ -578,6 +669,17 @@
           </div>
         </div>
 
+        <div class="contact-actions" data-reveal style="--delay: 180ms">
+          <a class="btn btn--primary" href="assets/Zarin-Anjum-Saimee-CV.docx" download="Zarin-Anjum-Saimee-CV.docx">
+            Download CV
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+          </a>
+          <a class="btn btn--ghost" href="#references">
+            Meet my references
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+          </a>
+        </div>
+
         <div class="contact-socials" data-reveal>
           <span>Or find me on</span>
           <div class="socials">
@@ -592,10 +694,84 @@
             </a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- References -->
+    <section class="section references" id="references" aria-labelledby="references-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-index" data-reveal>04 — References</p>
+          <h2 class="section-title" id="references-title" data-reveal style="--delay: 60ms">
+            People who can speak to my <em>work</em>.
+          </h2>
+          <p class="section-sub" data-reveal style="--delay: 120ms">
+            Faculty members from AIUB who have kindly agreed to be contacted about my
+            academic work and character.
+          </p>
+        </header>
+
+        <div class="ref-grid">
+          <article class="ref-card" data-reveal>
+            <span class="ref-avatar" aria-hidden="true">FK</span>
+            <div class="ref-body">
+              <h3>Dr. Farzana Khalil</h3>
+              <p class="ref-role">Associate Professor, Faculty</p>
+              <p class="ref-dept">Department of Natural Science [Chemistry]</p>
+              <a class="ref-mail" href="mailto:farzana.khalil@aiub.edu">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+                farzana.khalil@aiub.edu
+              </a>
+            </div>
+          </article>
+
+          <article class="ref-card" data-reveal style="--delay: 60ms">
+            <span class="ref-avatar" aria-hidden="true">MH</span>
+            <div class="ref-body">
+              <h3>Dr. Md. Habib Ullah</h3>
+              <p class="ref-role">Professor, Faculty</p>
+              <p class="ref-dept">Department of Natural Science [Physics]</p>
+              <a class="ref-mail" href="mailto:habib583@aiub.edu">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+                habib583@aiub.edu
+              </a>
+            </div>
+          </article>
+
+          <article class="ref-card" data-reveal style="--delay: 120ms">
+            <span class="ref-avatar" aria-hidden="true">SS</span>
+            <div class="ref-body">
+              <h3>Sirajum Munira Shifat</h3>
+              <p class="ref-role">Lecturer, Faculty</p>
+              <p class="ref-dept">Department of Computer Science</p>
+              <a class="ref-mail" href="mailto:munirasirajum@aiub.edu">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+                munirasirajum@aiub.edu
+              </a>
+            </div>
+          </article>
+
+          <article class="ref-card" data-reveal style="--delay: 180ms">
+            <span class="ref-avatar" aria-hidden="true">TR</span>
+            <div class="ref-body">
+              <h3>Md. Tanzeem Rahat</h3>
+              <p class="ref-role">Lecturer, Assessor [IQAC]</p>
+              <p class="ref-dept">Department of Computer Science</p>
+              <a class="ref-mail" href="mailto:tanzeem.rahat@aiub.edu">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+                tanzeem.rahat@aiub.edu
+              </a>
+            </div>
+          </article>
+        </div>
 
         <footer class="site-footer">
           <p>© <span id="year">2026</span> Zarin Anjum Saimee. All rights reserved.</p>
           <p class="footer-note">Designed &amp; built with HTML, CSS &amp; JavaScript.</p>
+          <a class="footer-link" href="assets/Zarin-Anjum-Saimee-CV.docx" download="Zarin-Anjum-Saimee-CV.docx">
+            Download CV
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+          </a>
           <a class="back-to-top" href="#home">
             Back to top
             <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>

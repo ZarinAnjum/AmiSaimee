@@ -6,8 +6,9 @@ A personal portfolio website for **Zarin Anjum Saimee**, built with plain HTML, 
 
 - **Home** — introduction, portrait, availability, and quick links
 - **About** — bio, education, toolkit, experience, awards & certifications
-- **Works** — selected projects, a research paper, and links to GitHub
-- **Contact** — email, phone, location, and social profiles
+- **Works** — selected projects with live demos, GitHub links, and a research paper
+- **Contact** — email, phone, location, social profiles, and CV download
+- **References** — faculty references with contact details
 
 A light/dark theme switch lives in the navbar. The chosen theme is saved in `localStorage`, and the page defaults to dark.
 
@@ -18,10 +19,8 @@ index.html                        Single-page site
 css/styles.css                    Design tokens, layout, components, responsive rules
 js/main.js                        Theme, navigation, scroll reveals, pointer effects
 assets/favicon.svg                Monogram favicon
-ZA_cv.pdf                         Downloadable CV
-assets/Zarin-Anjum-Saimee-CV.docx Legacy CV
-profile_picture.jpg               Portrait used in the hero
-sample1.png / sample2.png         Design references
+assets/Zarin-Anjum-Saimee-CV.docx Downloadable CV
+me.jpeg                           Portrait used in the hero
 ```
 
 ## Run locally

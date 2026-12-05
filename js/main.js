@@ -26,7 +26,7 @@
     }
 
     if (themeMeta) {
-      themeMeta.setAttribute("content", isLight ? "#f5f2ec" : "#080a0e");
+      themeMeta.setAttribute("content", isLight ? "#fbf3ee" : "#0a0407");
     }
 
     if (persist) {
@@ -44,6 +44,96 @@
     themeToggle.addEventListener("click", function () {
       var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
       applyTheme(next, true);
+    });
+  }
+
+  /* ---------- Custom cursor ---------- */
+  var cursor = document.querySelector(".cursor");
+
+  if (cursor && finePointer.matches && !reduceMotion.matches) {
+    var cursorRing = cursor.querySelector(".cursor__ring");
+    var cursorDot = cursor.querySelector(".cursor__dot");
+    var pointerX = window.innerWidth / 2;
+    var pointerY = window.innerHeight / 2;
+    var ringX = pointerX;
+    var ringY = pointerY;
+    var cursorFrame = null;
+    var cursorVisible = false;
+
+    root.classList.add("has-custom-cursor");
+
+    function renderCursor() {
+      ringX += (pointerX - ringX) * 0.18;
+      ringY += (pointerY - ringY) * 0.18;
+
+      cursorRing.style.transform =
+        "translate3d(" + ringX.toFixed(2) + "px, " + ringY.toFixed(2) +
+        "px, 0) translate(-50%, -50%)";
+      cursorDot.style.transform =
+        "translate3d(" + pointerX + "px, " + pointerY +
+        "px, 0) translate(-50%, -50%)";
+
+      if (Math.abs(pointerX - ringX) > 0.1 || Math.abs(pointerY - ringY) > 0.1) {
+        cursorFrame = window.requestAnimationFrame(renderCursor);
+      } else {
+        cursorFrame = null;
+      }
+    }
+
+    function queueCursor() {
+      if (!cursorFrame) {
+        cursorFrame = window.requestAnimationFrame(renderCursor);
+      }
+    }
+
+    document.addEventListener(
+      "pointermove",
+      function (event) {
+        if (event.pointerType === "touch") return;
+
+        pointerX = event.clientX;
+        pointerY = event.clientY;
+
+        if (!cursorVisible) {
+          cursorVisible = true;
+          ringX = pointerX;
+          ringY = pointerY;
+          cursor.classList.add("is-visible");
+        }
+
+        queueCursor();
+      },
+      { passive: true }
+    );
+
+    document.addEventListener(
+      "pointerover",
+      function (event) {
+        var target = event.target;
+        var interactive = target && target.closest
+          ? target.closest("a, button, [data-cursor]")
+          : null;
+
+        cursor.classList.toggle("is-hover", Boolean(interactive));
+      },
+      { passive: true }
+    );
+
+    document.addEventListener("pointerdown", function () {
+      cursor.classList.add("is-down");
+    });
+
+    document.addEventListener("pointerup", function () {
+      cursor.classList.remove("is-down");
+    });
+
+    document.addEventListener("mouseleave", function () {
+      cursorVisible = false;
+      cursor.classList.remove("is-visible", "is-hover", "is-down");
+    });
+
+    window.addEventListener("blur", function () {
+      cursor.classList.remove("is-visible", "is-down");
     });
   }
 
