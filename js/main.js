@@ -353,6 +353,57 @@
     });
   }
 
+  /* ---------- CV download ---------- */
+  var cvLinks = document.querySelectorAll('a[download][href$="Zarin_Anjum_Saimee_CV__.pdf"]');
+
+  cvLinks.forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      if (
+        typeof window.fetch !== "function" ||
+        typeof window.Blob !== "function" ||
+        typeof window.URL === "undefined" ||
+        typeof window.URL.createObjectURL !== "function"
+      ) {
+        return; // Native download attribute handles it.
+      }
+
+      event.preventDefault();
+
+      var filename = link.getAttribute("download") || "Zarin_Anjum_Saimee_CV__.pdf";
+
+      window
+        .fetch(link.href)
+        .then(function (response) {
+          if (!response.ok) throw new Error("CV download failed");
+          return response.arrayBuffer();
+        })
+        .then(function (buffer) {
+          // Force a generic binary download so browsers never open a PDF viewer.
+          var blob = new window.Blob([buffer], { type: "application/octet-stream" });
+          var objectUrl = window.URL.createObjectURL(blob);
+          var tempLink = document.createElement("a");
+          tempLink.href = objectUrl;
+          tempLink.download = filename;
+          tempLink.rel = "noopener";
+          document.body.appendChild(tempLink);
+          tempLink.click();
+          tempLink.remove();
+          window.setTimeout(function () {
+            window.URL.revokeObjectURL(objectUrl);
+          }, 2000);
+        })
+        .catch(function () {
+          // Fall back to the browser's native link handling.
+          var fallback = document.createElement("a");
+          fallback.href = link.href;
+          fallback.download = filename;
+          document.body.appendChild(fallback);
+          fallback.click();
+          fallback.remove();
+        });
+    });
+  });
+
   /* ---------- Footer year ---------- */
   var year = document.getElementById("year");
   if (year) {
