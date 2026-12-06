@@ -26,7 +26,7 @@
     }
 
     if (themeMeta) {
-      themeMeta.setAttribute("content", isLight ? "#fbf3ee" : "#0a0407");
+      themeMeta.setAttribute("content", isLight ? "#f4f3fb" : "#07060f");
     }
 
     if (persist) {

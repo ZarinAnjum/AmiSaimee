@@ -9,21 +9,21 @@
   --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
   --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
 
-  --bg: #0a0407;
-  --bg-soft: #11060c;
-  --surface: #170a12;
-  --surface-2: #200d18;
-  --text: #fff1e8;
-  --muted: #c6a3ab;
-  --faint: #8f6f7b;
-  --line: rgba(255, 214, 226, 0.09);
-  --line-strong: rgba(255, 214, 226, 0.18);
-  --accent: #ff3090;
+  --bg: #07060f;
+  --bg-soft: #0b0a1a;
+  --surface: #100e22;
+  --surface-2: #171432;
+  --text: #f2f0ff;
+  --muted: #b3aed2;
+  --faint: #7f79a3;
+  --line: rgba(206, 210, 255, 0.09);
+  --line-strong: rgba(206, 210, 255, 0.18);
+  --accent: #8b5cf6;
   --accent-2: #3060ff;
-  --accent-ink: #fff4ed;
-  --glow: rgba(255, 48, 144, 0.32);
+  --accent-ink: #f6f4ff;
+  --glow: rgba(139, 92, 246, 0.34);
   --green: #ffb45c;
-  --header-bg: rgba(10, 4, 7, 0.7);
+  --header-bg: rgba(7, 6, 15, 0.7);
   --shadow: 0 34px 80px -34px rgba(0, 0, 0, 0.78);
 
   --shell: 1180px;
@@ -34,22 +34,22 @@
 }
 
 [data-theme="light"] {
-  --bg: #fbf3ee;
-  --bg-soft: #f4e7e1;
-  --surface: #fffaf7;
-  --surface-2: #f9eee9;
-  --text: #200a13;
-  --muted: #6e4f59;
-  --faint: #997983;
-  --line: rgba(32, 10, 19, 0.1);
-  --line-strong: rgba(32, 10, 19, 0.2);
-  --accent: #d90d63;
+  --bg: #f4f3fb;
+  --bg-soft: #e9e7f7;
+  --surface: #fdfcff;
+  --surface-2: #f1effb;
+  --text: #131029;
+  --muted: #575179;
+  --faint: #7c769c;
+  --line: rgba(19, 16, 41, 0.1);
+  --line-strong: rgba(19, 16, 41, 0.2);
+  --accent: #7c3aed;
   --accent-2: #2447e6;
   --accent-ink: #ffffff;
-  --glow: rgba(217, 13, 99, 0.2);
+  --glow: rgba(124, 58, 237, 0.2);
   --green: #b55a00;
-  --header-bg: rgba(251, 243, 238, 0.74);
-  --shadow: 0 34px 70px -38px rgba(64, 17, 39, 0.3);
+  --header-bg: rgba(244, 243, 251, 0.74);
+  --shadow: 0 34px 70px -38px rgba(35, 25, 80, 0.3);
 }
 
 /* ---------- Reset & base ---------- */
@@ -731,7 +731,7 @@ body.menu-open .nav-scrim {
   aspect-ratio: 1;
   top: 42%;
   left: 34%;
-  background: #ff8a3d;
+  background: #6d5cff;
   opacity: 0.18;
   animation: orb-drift 26s ease-in-out infinite alternate;
 }
